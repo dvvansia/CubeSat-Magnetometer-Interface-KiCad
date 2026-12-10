@@ -1,0 +1,802 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b86f7ad9-abc6-5397-b7b5-540dd7371f4b")
+	(paper "A4")
+	(title_block
+		(title "CubeSat Magnetometer - Sheet 02: MAGNETOMETER")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Hierarchical sheet MAGNETOMETER")
+		(comment 2 "Parent: ROOT (CubeSat_Magnetometer.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "CubeSat_Mag:MMC5983MA"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -12.7 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MMC5983MA"
+				(at -12.7 -19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CubeSat_Mag:MEMSIC_LGA-16_3x3mm_P0.5mm"
+				(at 0 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5983MADatasheetRevA.pdf"
+				(at 0 -25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "MEMSIC 3-axis AMR magnetic sensor, +/-8 G, 18-bit, I2C (400 kHz) / SPI (10 MHz), SET/RESET, temperature sensor, LGA-16 3x3x1 mm"
+				(at 0 -27.94 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "MEMSIC"
+				(at 0 -30.48 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "MMC5983MA"
+				(at 0 -33.02 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "magnetometer compass AMR 3-axis I2C SPI MEMSIC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MEMSIC*LGA*16*3x3mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MMC5983MA_0_1"
+				(rectangle
+					(start -12.7 12.7)
+					(end 12.7 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MMC5983MA_1_1"
+				(pin power_in line
+					(at -15.24 7.62 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 2.54 0)
+					(length 2.54)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 2.54)
+					(name "SPI_CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -7.62 0)
+					(length 2.54)
+					(name "CAP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 7.62 180)
+					(length 2.54)
+					(name "SCL/SPI_SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 2.54)
+					(name "SDA/SPI_SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "INT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 15.24 -7.62 180)
+					(length 2.54)
+					(name "SPI_SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -2.54 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 2.54 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 15.24 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction (at 99.06 63.5) (diameter 0) (color 0 0 0 0) (uuid "be3b31f1-fd4e-5c71-9651-dafc9925464d"))
+	(junction (at 114.3 63.5) (diameter 0) (color 0 0 0 0) (uuid "0e39516c-ab0e-5a29-a1ff-94af7f424c0b"))
+	(junction (at 129.54 63.5) (diameter 0) (color 0 0 0 0) (uuid "95659ab5-e011-5711-9c3c-9b8df27b0b9b"))
+	(junction (at 129.54 99.06) (diameter 0) (color 0 0 0 0) (uuid "fac27853-8a9e-532a-bb84-b3627d91b273"))
+	(junction (at 165.1 121.92) (diameter 0) (color 0 0 0 0) (uuid "23c72341-cec3-5f36-b5f9-e5be21a76627"))
+	(no_connect (at 180.34 109.22) (uuid "e7e9d868-1e19-5b70-b2f3-5818bd027241"))
+	(no_connect (at 157.48 86.36) (uuid "88b2b361-5786-507f-9a5f-594d90df7531"))
+	(no_connect (at 160.02 86.36) (uuid "d67dbf63-8604-5d5d-a768-837d6c077b8e"))
+	(no_connect (at 162.56 86.36) (uuid "6fdea232-49e0-59a8-a32a-721f721b28fc"))
+	(no_connect (at 165.1 86.36) (uuid "837faa87-36fc-548a-93f9-71dd702a840b"))
+	(no_connect (at 167.64 86.36) (uuid "25696aa6-4b28-5629-a160-3eb9ff5f08c9"))
+	(no_connect (at 170.18 86.36) (uuid "d0451f44-09b2-5afc-8c10-68c32e682ac4"))
+	(wire (pts (xy 25.4 63.5) (xy 99.06 63.5)) (stroke (width 0) (type default)) (uuid "152055a0-e14b-55db-81cc-fa92acc0deaf"))
+	(wire (pts (xy 99.06 63.5) (xy 114.3 63.5)) (stroke (width 0) (type default)) (uuid "80c94fa4-94ee-51df-bb41-daf06395a57e"))
+	(wire (pts (xy 114.3 63.5) (xy 129.54 63.5)) (stroke (width 0) (type default)) (uuid "16380bbd-757f-55c5-9db0-b77e19c3ef61"))
+	(wire (pts (xy 129.54 63.5) (xy 137.16 63.5)) (stroke (width 0) (type default)) (uuid "ab64b503-3d76-5280-9c0e-d6e58a1f7664"))
+	(wire (pts (xy 99.06 63.5) (xy 99.06 66.04)) (stroke (width 0) (type default)) (uuid "97cbdc2b-a354-5ff8-8476-214a1d44ad39"))
+	(wire (pts (xy 114.3 63.5) (xy 114.3 66.04)) (stroke (width 0) (type default)) (uuid "48e03694-dc45-5ced-a3ae-b61e7fc93a9b"))
+	(wire (pts (xy 137.16 63.5) (xy 137.16 93.98)) (stroke (width 0) (type default)) (uuid "e6a2953e-6497-523f-a38e-e07a827e5241"))
+	(wire (pts (xy 137.16 93.98) (xy 149.86 93.98)) (stroke (width 0) (type default)) (uuid "a8819753-ba13-5142-9fba-28b5d73583cb"))
+	(wire (pts (xy 129.54 63.5) (xy 129.54 99.06)) (stroke (width 0) (type default)) (uuid "e68b880c-3fca-5f2c-ab4c-69cc66937398"))
+	(wire (pts (xy 129.54 99.06) (xy 129.54 104.14)) (stroke (width 0) (type default)) (uuid "dddd16b6-0389-5410-873c-892601b86af4"))
+	(wire (pts (xy 129.54 99.06) (xy 149.86 99.06)) (stroke (width 0) (type default)) (uuid "c9623db9-736c-5f05-bcf8-9b328aeea59c"))
+	(wire (pts (xy 129.54 104.14) (xy 149.86 104.14)) (stroke (width 0) (type default)) (uuid "b88c3ca1-a4cf-5aa6-9ef6-da326a35faa0"))
+	(wire (pts (xy 149.86 109.22) (xy 142.24 109.22)) (stroke (width 0) (type default)) (uuid "6d6b3733-07de-5870-b787-34d4746923af"))
+	(wire (pts (xy 142.24 109.22) (xy 142.24 111.76)) (stroke (width 0) (type default)) (uuid "ba80faaa-a4a2-52d9-b170-07cb377d5d83"))
+	(wire (pts (xy 162.56 116.84) (xy 162.56 121.92)) (stroke (width 0) (type default)) (uuid "77d85b8a-cb0e-51fb-b589-4c3e0811f03f"))
+	(wire (pts (xy 162.56 121.92) (xy 165.1 121.92)) (stroke (width 0) (type default)) (uuid "83aa0c33-3fe4-5608-b39f-909dfaaaea4c"))
+	(wire (pts (xy 165.1 121.92) (xy 167.64 121.92)) (stroke (width 0) (type default)) (uuid "865e8524-1289-5e58-94c9-806124648891"))
+	(wire (pts (xy 167.64 116.84) (xy 167.64 121.92)) (stroke (width 0) (type default)) (uuid "770c5365-0d4f-5094-833c-f2189bacf9ad"))
+	(wire (pts (xy 165.1 121.92) (xy 165.1 124.46)) (stroke (width 0) (type default)) (uuid "84e77f3e-ccb8-5bd7-9dd7-2a7cb69237ae"))
+	(wire (pts (xy 180.34 93.98) (xy 205.74 93.98)) (stroke (width 0) (type default)) (uuid "1f4205ab-562b-58aa-9ae8-eb46cfeef144"))
+	(wire (pts (xy 180.34 99.06) (xy 205.74 99.06)) (stroke (width 0) (type default)) (uuid "83a5d609-8ee5-5b31-80ce-39b837657e71"))
+	(wire (pts (xy 180.34 104.14) (xy 205.74 104.14)) (stroke (width 0) (type default)) (uuid "2c02644f-fadf-5c0e-a3a4-90028cc18343"))
+	(rectangle (start 91.44 50.8) (end 231.14 137.16) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "e4212b64-2287-570c-8bef-44631f2565b2"))
+	(text "C3: VDD (pin 2)\nplace at U1 pin 2" (exclude_from_sim no) (at 93.98 80.01 0) (effects (font (size 1 1)) (justify left top)) (uuid "21ce1031-ef43-52c0-bdde-d7e23d8c8cd5"))
+	(text "C4: VDDIO (pin 13)\nplace at U1 pin 13" (exclude_from_sim no) (at 109.22 80.01 0) (effects (font (size 1 1)) (justify left top)) (uuid "18e6a80d-29d8-5fe8-b4e7-d4b0bc8cd960"))
+	(text "SPI_CS tied to VDDIO\n= I2C mode" (exclude_from_sim no) (at 118.11 106.68 0) (effects (font (size 1 1)) (justify left top)) (uuid "685e7720-f03f-52b1-b0d4-c7e8b2c05cd9"))
+	(text "C5: CAP (pin 10) SET/RESET\nreservoir, >= 10 uF effective\nlow-ESR, at U1 pin 10" (exclude_from_sim no) (at 118.11 127 0) (effects (font (size 1 1)) (justify left top)) (uuid "7ce40516-b3fe-5bd8-a3ad-030ebb67e65b"))
+	(text "SPI_SDO unused in I2C mode\n(datasheet p.10 I2C diagram)" (exclude_from_sim no) (at 185.42 111.76 0) (effects (font (size 1 1)) (justify left top)) (uuid "c1da94c2-5721-50f8-916d-cea72a322e08"))
+	(text "Pins 3,6,7,8,12,14 = NC\n(datasheet p.9): left open" (exclude_from_sim no) (at 172.72 78.74 0) (effects (font (size 1 1)) (justify left top)) (uuid "4d5847b5-5fa0-576d-9f47-80dfe67fd3fc"))
+	(text "MMC5983MA 3-AXIS MAGNETOMETER (I2C, single 3.3 V supply)" (exclude_from_sim no) (at 92.71 52.07 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "5533d0d0-0a60-5deb-87a8-3036e4cf1b18"))
+	(text "DESIGN NOTES - MAGNETOMETER   (all pin data verified against MEMSIC MMC5983MA datasheet Rev A)\nPin | Name        | Connection on this board\n 1  | SCL/SPI_SCK | I2C_SCL (2.7k pull-up, sheet 03)     2  | VDD   | +3V3_SENSOR, C3 1 uF\n 4  | SPI_CS      | tied to VDDIO -> I2C interface      13 | VDDIO | +3V3_SENSOR, C4 100 nF\n 16 | SDA/SPI_SDI | I2C_SDA (2.7k pull-up, sheet 03)    10 | CAP   | C5 to GND (SET/RESET reservoir)\n 15 | INT         | MAG_INT, active HIGH, hi-Z until enabled -> 100k pull-down on sheet 03\n 5  | SPI_SDO     | not used (I2C)    9, 11 | GND    3, 6, 7, 8, 12, 14 | NC, not connected\nSupply 2.8-3.6 V (abs. max 3.6 V). VDD and CAP are shorted inside the device (datasheet p.11).\nC5: MEMSIC asks for >= 10 uF low-ESR at CAP. 22 uF / 10 V 1206 is used so that >= 10 uF remains at 3.3 V DC bias.\nSET/RESET is done in software (Control register 0, 09H). The chip has NO reset or address pin (fixed address 0x30).\nSensing axes (datasheet p.20, after SET): +X toward the pins 5-8 side, +Y toward the pins 9-12 side, Z into the board." (exclude_from_sim no) (at 20.32 142.24 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "ebadb129-be2f-50a6-bc78-85ea7b67be03"))
+	(label "+3V3_SENSOR" (at 30.48 63.5 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ff472345-9bf6-519f-a98e-e5c91328abdd"))
+	(hierarchical_label "+3V3_SENSOR" (shape input) (at 25.4 63.5 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "33428255-894d-58d2-bfc5-c0b7e38eb9f6"))
+	(hierarchical_label "I2C_SCL" (shape input) (at 205.74 93.98 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c412eac-b694-5b83-8ba7-b627f026750b"))
+	(hierarchical_label "I2C_SDA" (shape bidirectional) (at 205.74 99.06 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cdeaca61-96ac-543b-a9d1-9bf46e521696"))
+	(hierarchical_label "MAG_INT" (shape output) (at 205.74 104.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1d905d2b-a0e7-5167-b906-c20b83cef938"))
+	(symbol (lib_id "CubeSat_Mag:MMC5983MA") (at 165.1 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "17bc9bed-b5a5-5189-a9e6-39b252dcdf99")
+		(property "Reference" "U1" (at 152.4 82.55 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "MMC5983MA" (at 152.4 123.19 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "CubeSat_Mag:MEMSIC_LGA-16_3x3mm_P0.5mm" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5983MADatasheetRevA.pdf" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "MEMSIC 3-axis AMR magnetic sensor, +/-8 G, 18-bit, I2C (400 kHz) / SPI (10 MHz), SET/RESET, temperature sensor, LGA-16 3x3x1 mm" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "MEMSIC" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "MMC5983MA" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "3-axis AMR, +/-8 G, 18-bit, VDD 2.8-3.6 V, I2C addr 0x30, LGA-16 3x3x1 mm" (at 152.4 125.73 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "2" (uuid "60b91350-db06-59f0-9cb7-3a5c14fcd64a"))
+		(pin "13" (uuid "1a47b980-639d-5f05-b513-23bff08d9605"))
+		(pin "4" (uuid "ad3b60b3-25f1-5b72-b092-fecfb7100280"))
+		(pin "10" (uuid "4d2e1d97-c502-5662-95a5-770c64bdf362"))
+		(pin "1" (uuid "2b60a0da-614a-554b-baaf-96eecebab3a6"))
+		(pin "16" (uuid "e893d9a4-5732-5d8f-8193-102a2bf22922"))
+		(pin "15" (uuid "23d8bc77-e7eb-55da-baa1-de0b41e0f1a0"))
+		(pin "5" (uuid "f19f7445-3426-5ee4-a282-d7163722d69c"))
+		(pin "9" (uuid "e56159f2-4954-52cd-9250-a70753cfae87"))
+		(pin "11" (uuid "98d18626-7dc9-5467-a9e8-a7a97608e785"))
+		(pin "3" (uuid "be10ae16-f291-5687-b540-b65fb62768fa"))
+		(pin "6" (uuid "9bbd8c17-7351-5bed-9fcf-614f37739a91"))
+		(pin "7" (uuid "d7f45ba0-c576-5896-a7eb-4c2440f3426b"))
+		(pin "8" (uuid "451fbdcc-1520-52d7-948f-03fa1fd3f080"))
+		(pin "12" (uuid "cd0423c9-d224-53c1-8626-aeeeaafc9e04"))
+		(pin "14" (uuid "e53d73a2-225e-5570-915c-ec2df6995b2d"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "U1") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 99.06 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "496825fb-793d-5081-83f8-325b1d28751e")
+		(property "Reference" "C3" (at 101.6 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 101.6 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 101.6 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 101.6 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor, X7R/X5R" (at 101.6 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1uF 16V X7R 0603" (at 101.6 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "0ec0eea1-da3a-5f83-a8a4-ec4a38dee0b1"))
+		(pin "2" (uuid "cc599ea6-1739-565b-99a4-45737c858155"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "C3") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 99.06 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7cd539de-6781-56c8-9b0c-ef3eee608fa6")
+		(property "Reference" "#PWR301" (at 99.06 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 99.06 78.06 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 99.06 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 99.06 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 99.06 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2eb80e24-9c2e-5cf1-bf3b-11ec9cae412b"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "#PWR301") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 114.3 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4797861f-b8a2-546d-91ec-3d867a60598e")
+		(property "Reference" "C4" (at 116.84 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 116.84 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 116.84 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 116.84 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor, X7R/X5R" (at 116.84 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100nF 16V X7R 0603" (at 116.84 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "f63f2653-9038-5423-b31f-c94479b7db74"))
+		(pin "2" (uuid "92237b4a-cd65-5120-8d46-26750ab1e622"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "C4") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 114.3 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "48fddda0-54da-5d13-9d55-b3aed70abb26")
+		(property "Reference" "#PWR302" (at 114.3 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 114.3 78.06 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 114.3 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 114.3 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 114.3 80.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2d82c83f-4527-5ea7-b369-e77a91a36072"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "#PWR302") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 142.24 115.57 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ee7cf24c-d35f-58ef-b475-84ec2a3b8594")
+		(property "Reference" "C5" (at 144.78 114.3 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22uF" (at 144.78 116.84 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor, X7R/X5R" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "22uF 10V X5R 1206 low-ESR" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "05435939-75d6-5428-b2b0-c850c88902ca"))
+		(pin "2" (uuid "dbf84bf1-8bd4-52b1-bcf9-a3d4c8c4f8cb"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "C5") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 142.24 119.38 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "039882ff-58b5-5a5f-8af3-6c915f805dae")
+		(property "Reference" "#PWR303" (at 142.24 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 142.24 123.78 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 142.24 126.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 142.24 126.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 142.24 126.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e44d4c51-b558-5b4c-ad82-4c37e81c6472"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "#PWR303") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 165.1 124.46 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3e634890-dab6-5ff6-afd1-8a49745e7883")
+		(property "Reference" "#PWR304" (at 165.1 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 165.1 128.86 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 165.1 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 165.1 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 165.1 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3273e78e-1ac5-5297-9034-416918dbd6c0"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/a9269830-2a28-5646-bfd1-72bdcfaae367" (reference "#PWR304") (unit 1))))
+	)
+	(embedded_fonts no)
+)

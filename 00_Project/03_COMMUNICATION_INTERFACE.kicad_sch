@@ -1,0 +1,461 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b475096c-5b95-56dc-a4eb-4c2914548ee4")
+	(paper "A4")
+	(title_block
+		(title "CubeSat Magnetometer - Sheet 03: COMMUNICATION_INTERFACE")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Hierarchical sheet COMMUNICATION_INTERFACE")
+		(comment 2 "Parent: ROOT (CubeSat_Magnetometer.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction (at 76.2 63.5) (diameter 0) (color 0 0 0 0) (uuid "eb80b4ea-8997-5895-8935-55d5b039b217"))
+	(junction (at 76.2 88.9) (diameter 0) (color 0 0 0 0) (uuid "ef58adb3-a64d-569b-a287-35290c5565fb"))
+	(junction (at 91.44 101.6) (diameter 0) (color 0 0 0 0) (uuid "e8fec429-335b-57d7-a333-6734a1bd6447"))
+	(junction (at 106.68 114.3) (diameter 0) (color 0 0 0 0) (uuid "b5486df5-4c17-5b40-b12e-b4d14622f65e"))
+	(wire (pts (xy 25.4 63.5) (xy 76.2 63.5)) (stroke (width 0) (type default)) (uuid "fb946c37-11cc-5e31-afb3-0b789d29b393"))
+	(wire (pts (xy 76.2 63.5) (xy 91.44 63.5)) (stroke (width 0) (type default)) (uuid "d4a0c864-571d-5984-8683-aebd67189cfb"))
+	(wire (pts (xy 76.2 63.5) (xy 76.2 66.04)) (stroke (width 0) (type default)) (uuid "69a64f91-c79a-5e03-8d6f-51ae6bd38d6e"))
+	(wire (pts (xy 91.44 63.5) (xy 91.44 66.04)) (stroke (width 0) (type default)) (uuid "c3950366-1a09-5546-9418-05cc46df6984"))
+	(wire (pts (xy 76.2 73.66) (xy 76.2 88.9)) (stroke (width 0) (type default)) (uuid "68df1962-215c-5d4b-a996-b9aa59dd9368"))
+	(wire (pts (xy 91.44 73.66) (xy 91.44 101.6)) (stroke (width 0) (type default)) (uuid "e09a81d1-50a5-5fef-b5ec-3c800574ce0c"))
+	(wire (pts (xy 25.4 88.9) (xy 76.2 88.9)) (stroke (width 0) (type default)) (uuid "bdbdcf84-c85e-5815-8666-9f3e049babfd"))
+	(wire (pts (xy 76.2 88.9) (xy 132.08 88.9)) (stroke (width 0) (type default)) (uuid "dc3146e1-0984-5d32-acc7-43ab47da1507"))
+	(wire (pts (xy 25.4 101.6) (xy 91.44 101.6)) (stroke (width 0) (type default)) (uuid "6462ea21-2ab3-596a-8d50-119cb3fc5053"))
+	(wire (pts (xy 91.44 101.6) (xy 132.08 101.6)) (stroke (width 0) (type default)) (uuid "ec95681a-c8f3-53ec-b555-0eb7640202ef"))
+	(wire (pts (xy 25.4 114.3) (xy 106.68 114.3)) (stroke (width 0) (type default)) (uuid "04b002ac-2e45-5831-bc38-3dd7016f4fe6"))
+	(wire (pts (xy 106.68 114.3) (xy 132.08 114.3)) (stroke (width 0) (type default)) (uuid "7b7a55b8-1c50-5c47-bd74-acaf11a8721e"))
+	(wire (pts (xy 106.68 114.3) (xy 106.68 116.84)) (stroke (width 0) (type default)) (uuid "ac5660ea-2191-5414-877f-95e95f8b1441"))
+	(wire (pts (xy 132.08 88.9) (xy 132.08 83.82)) (stroke (width 0) (type default)) (uuid "edf36230-d2b0-5dbd-b274-f06eabfd1d96"))
+	(wire (pts (xy 132.08 101.6) (xy 132.08 96.52)) (stroke (width 0) (type default)) (uuid "eb2065e7-a42b-500a-a10d-cb50a52b8b52"))
+	(wire (pts (xy 132.08 114.3) (xy 132.08 109.22)) (stroke (width 0) (type default)) (uuid "a5cc72f1-cf9d-5731-a49c-77c172417b9d"))
+	(rectangle (start 20.32 50.8) (end 152.4 134.62) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "5a0832de-dc67-5eb1-864d-2c8ae68b652b"))
+	(text "R2: SCL pull-up" (exclude_from_sim no) (at 78.74 76.2 0) (effects (font (size 1 1)) (justify left top)) (uuid "1367c158-b4be-5ed8-9a8a-8a1e36ae0a69"))
+	(text "R3: SDA pull-up" (exclude_from_sim no) (at 93.98 76.2 0) (effects (font (size 1 1)) (justify left top)) (uuid "57e6b7b5-3a0e-5c4f-bcef-33796d8cc9a7"))
+	(text "R4: INT pull-down\n(INT is hi-Z until enabled)" (exclude_from_sim no) (at 116.84 120.65 0) (effects (font (size 1 1)) (justify left top)) (uuid "50e953dc-11f6-5469-b234-c980b9ec18c3"))
+	(text "I2C BUS PULL-UPS, INTERRUPT BIAS, TEST POINTS" (exclude_from_sim no) (at 21.59 52.07 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "da0d1355-8d7c-59ca-a583-04bb6fc1a481"))
+	(text "DESIGN NOTES - COMMUNICATION_INTERFACE  (I2C fast mode, 400 kHz, 7-bit address 0x30 = 0110000b)\n1. I2C lines are open-drain: they need one pull-up each. MEMSIC Rp guide: 2.7k for a bus < 10 cm (datasheet p.12).\n   Rmin = (3.3 V - 0.4 V) / 3 mA = 967 Ohm.  Rmax = tr / (0.8473 x Cb) = 300 ns / (0.8473 x 100 pF) = 3.54 kOhm.\n   2.7k: tr = 0.8473 x 2.7k x 100 pF = 229 ns < 300 ns,  sink current 3.3 V / 2.7k = 1.22 mA < 3 mA.  -> OK\n   If the OBC already has pull-ups, the parallel value must stay >= 967 Ohm (e.g. 2.7k || 2.7k = 1.35k is still OK).\n   Cb (100 pF) is an estimate: sensor + PCB + ESD 1.5 pF/line + < 20 cm harness. Measure tr on the real harness.\n2. MAG_INT: INT is active HIGH and stays hi-Z until INT_meas_done_en is set (datasheet p.11/15).\n   R4 100k holds it LOW so the OBC never reads a floating line. Load when high: 3.3 V / 100k = 33 uA.\n3. No reset or control line is needed: the MMC5983MA has no reset pin; use SW_RST (Control register 1, 0AH).\n4. SPI (10 MHz) is NOT implemented in v1.0: it would need SPI_CS driven by the OBC instead of tied high, SPI_SDO routed,\n   and two more connector pins. Kept out on purpose to keep the first version simple." (exclude_from_sim no) (at 20.32 142.24 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "a4773198-f436-5bd9-89d1-53107f0ad54f"))
+	(label "+3V3_SENSOR" (at 30.48 63.5 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f06b510-d4ba-598c-802e-eac0751d712a"))
+	(label "I2C_SCL" (at 40.64 88.9 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5b48bc1d-82e2-5e1d-b10e-0e8ccb97dd6d"))
+	(label "I2C_SDA" (at 40.64 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ec4f1c31-01a8-5fbe-907a-d5f7e1896ae5"))
+	(label "MAG_INT" (at 40.64 114.3 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0a322292-bcc6-5d3f-8385-d77b3fa6599a"))
+	(hierarchical_label "+3V3_SENSOR" (shape input) (at 25.4 63.5 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6fcd2d80-82b6-5968-aa41-c9c35cb86f70"))
+	(hierarchical_label "I2C_SCL" (shape bidirectional) (at 25.4 88.9 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4963b1ab-ef8d-522b-97af-0e804705c0f6"))
+	(hierarchical_label "I2C_SDA" (shape bidirectional) (at 25.4 101.6 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "255f1187-d65e-5632-8094-00deb195b533"))
+	(hierarchical_label "MAG_INT" (shape bidirectional) (at 25.4 114.3 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "64fcc1d3-99ac-50ca-9afc-0272bb172c87"))
+	(symbol (lib_id "Device:R") (at 76.2 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2d4d14f0-2f91-5430-90b6-0ea3e1327ba4")
+		(property "Reference" "R2" (at 78.74 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.7k" (at 78.74 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 78.74 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 78.74 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Thick-film chip resistor" (at 78.74 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "2.7 kOhm 1% 0.1 W 0603 (I2C pull-up)" (at 78.74 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "c1aaa0fc-380d-52c9-9045-243cee82d7e5"))
+		(pin "2" (uuid "5d4723e2-88fc-577b-9ef2-5004881f8970"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "R2") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 91.44 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dadade6b-a01b-50a8-bebd-70ff3bdf4c42")
+		(property "Reference" "R3" (at 93.98 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.7k" (at 93.98 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 93.98 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 93.98 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Thick-film chip resistor" (at 93.98 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "2.7 kOhm 1% 0.1 W 0603 (I2C pull-up)" (at 93.98 73.66 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "da5cdbf4-2d0d-5631-9bed-655fe66414f5"))
+		(pin "2" (uuid "a5570a1e-6c4b-5f9f-9aa2-ab6a845af2de"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "R3") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 106.68 120.65 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "76abac52-bf57-5718-84a3-a45ed3c64b8c")
+		(property "Reference" "R4" (at 109.22 119.38 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100k" (at 109.22 121.92 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 109.22 124.46 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 109.22 124.46 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Thick-film chip resistor" (at 109.22 124.46 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100 kOhm 1% 0.1 W 0603 (INT pull-down)" (at 109.22 124.46 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "ca17ef5c-5281-56dc-aa00-0b902eef0e54"))
+		(pin "2" (uuid "e0add2e7-ecb6-5dcb-9b7e-e3259e003831"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "R4") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 106.68 124.46 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "8c7e44d4-4d0e-5e6e-bfa1-dc4e1c09e75c")
+		(property "Reference" "#PWR401" (at 106.68 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 106.68 128.86 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 106.68 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 106.68 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 106.68 131.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "4f1380a7-1bfb-5ce0-817b-e09fc1efad2c"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "#PWR401") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 132.08 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "db6eaf1e-8e7c-564b-ac59-b0221ebf4e34")
+		(property "Reference" "TP3" (at 133.985 79.375 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "I2C_SCL" (at 133.985 81.28 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 133.985 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 133.985 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 133.985 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 133.985 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "ec9e41d6-cb87-5659-9ad3-33625a74ca0a"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "TP3") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 132.08 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "59c0ebc9-1bd0-5850-955e-a0c6c673b70f")
+		(property "Reference" "TP4" (at 133.985 92.075 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "I2C_SDA" (at 133.985 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 133.985 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 133.985 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 133.985 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 133.985 96.52 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "725ce66f-9809-508d-a7a2-5b2a28a768fa"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "TP4") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 132.08 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "32b9b16f-7b89-5446-a19d-5784664da7f8")
+		(property "Reference" "TP5" (at 133.985 104.775 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "MAG_INT" (at 133.985 106.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 133.985 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 133.985 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 133.985 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 133.985 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "05916465-eef1-5095-b275-de689ff49f6d"))
+		(instances (project "CubeSat_Magnetometer" (path "/f34909de-1a46-53e6-a8ed-fe498d49ed2c/9c2eb786-09b5-5bf5-a68f-1bcb28650554" (reference "TP5") (unit 1))))
+	)
+	(embedded_fonts no)
+)

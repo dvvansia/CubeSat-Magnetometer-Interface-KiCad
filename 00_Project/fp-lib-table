@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CubeSat_Mag")(type "KiCad")(uri "${KIPRJMOD}/../01_Libraries/CubeSat_Mag.pretty")(options "")(descr "Project footprints: MEMSIC LGA-16 3x3 mm (land pattern per MEMSIC datasheet p.20)"))
+)

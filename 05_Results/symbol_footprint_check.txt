@@ -1,0 +1,22 @@
+C1   Capacitor_SMD:C_1206_3216Metric                                symbol pins 1,2                          pads 1,2                          OK
+C2   Capacitor_SMD:C_0603_1608Metric                                symbol pins 1,2                          pads 1,2                          OK
+J1   Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical            symbol pins 1,2                          pads 1,2                          OK
+JP1  Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm          symbol pins 1,2                          pads 1,2                          OK
+Q1   Package_TO_SOT_SMD:SOT-23                                      symbol pins 1,2,3                        pads 1,2,3                        OK
+R1   Resistor_SMD:R_0603_1608Metric                                 symbol pins 1,2                          pads 1,2                          OK
+TP1  TestPoint:TestPoint_Pad_D1.5mm                                 symbol pins 1                            pads 1                            OK
+TP2  TestPoint:TestPoint_Pad_D1.5mm                                 symbol pins 1                            pads 1                            OK
+C3   Capacitor_SMD:C_0603_1608Metric                                symbol pins 1,2                          pads 1,2                          OK
+C4   Capacitor_SMD:C_0603_1608Metric                                symbol pins 1,2                          pads 1,2                          OK
+C5   Capacitor_SMD:C_1206_3216Metric                                symbol pins 1,2                          pads 1,2                          OK
+U1   CubeSat_Mag:MEMSIC_LGA-16_3x3mm_P0.5mm                         symbol pins 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 pads 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 OK
+R2   Resistor_SMD:R_0603_1608Metric                                 symbol pins 1,2                          pads 1,2                          OK
+R3   Resistor_SMD:R_0603_1608Metric                                 symbol pins 1,2                          pads 1,2                          OK
+R4   Resistor_SMD:R_0603_1608Metric                                 symbol pins 1,2                          pads 1,2                          OK
+TP3  TestPoint:TestPoint_Pad_D1.5mm                                 symbol pins 1                            pads 1                            OK
+TP4  TestPoint:TestPoint_Pad_D1.5mm                                 symbol pins 1                            pads 1                            OK
+TP5  TestPoint:TestPoint_Pad_D1.5mm                                 symbol pins 1                            pads 1                            OK
+C6   Capacitor_SMD:C_0603_1608Metric                                symbol pins 1,2                          pads 1,2                          OK
+D1   Package_TO_SOT_SMD:SOT-553                                     symbol pins 1,2,3,4,5                    pads 1,2,3,4,5                    OK
+J2   Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical   symbol pins 1,2,3,4,5,6,MP               pads 1,2,3,4,5,6,MP               OK
+ALL OK

@@ -1,0 +1,70 @@
+{
+  "board": {
+    "design_settings": {}
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "CubeSat_Magnetometer.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 2147483647
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "pcbnew": {
+    "last_paths": {},
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "f34909de-1a46-53e6-a8ed-fe498d49ed2c",
+      "Root"
+    ],
+    [
+      "bb97985d-bf19-57d4-8417-c1115e2e879a",
+      "POWER_INPUT"
+    ],
+    [
+      "a9269830-2a28-5646-bfd1-72bdcfaae367",
+      "MAGNETOMETER"
+    ],
+    [
+      "9c2eb786-09b5-5bf5-a68f-1bcb28650554",
+      "COMMUNICATION_INTERFACE"
+    ],
+    [
+      "415fd725-683d-5964-b313-6fdb297edf7a",
+      "OBC_INTERFACE"
+    ]
+  ],
+  "text_variables": {}
+}
